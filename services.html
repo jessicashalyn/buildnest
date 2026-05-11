@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Services | Man Construction, Inc. - Commercial Construction Services Texas</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Inter typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assets/css/services.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-icon"><i class="fas fa-hard-hat"></i></span>
+            <span class="logo-text">Man Construction, Inc.</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="services.html" class="active">SERVICES</a>
+            <a href="projects.html">PROJECTS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+        <div class="header-status">
+            <div class="weather">
+                <i class="fas fa-sun"></i>
+                <span id="temperature">33°C</span>
+                <span>Partly sunny</span>
+            </div>
+            <div class="language">
+                <i class="fas fa-globe"></i>
+                <span>ENG</span>
+                <span>IN</span>
+            </div>
+            <div class="datetime">
+                <i class="far fa-clock"></i>
+                <span id="currentTime">11:57 AM</span>
+                <span id="currentDate">11-05-2026</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="services-hero">
+        <div class="hero-bg-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1 class="hero-title animate-slide-up">Services</h1>
+            <div class="hero-breadcrumb">
+                <span><a href="index.html">HOME</a></span> / <span>SERVICES</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Navigation Tabs -->
+    <section class="service-tabs-section">
+        <div class="container">
+            <div class="service-tabs" id="serviceTabs">
+                <button class="tab-btn active" data-service="safety">JOB SITE SAFETY</button>
+                <button class="tab-btn" data-service="precon">PRE-CONSTRUCTION SERVICES</button>
+                <button class="tab-btn" data-service="construction">CONSTRUCTION MANAGEMENT</button>
+                <button class="tab-btn" data-service="technology">TECHNOLOGY IN CONSTRUCTION</button>
+                <button class="tab-btn" data-service="markets">MARKETS WE SERVE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Service Content Section -->
+    <section class="service-content-section">
+        <div class="container">
+            <div id="serviceContent" class="service-content">
+                <!-- Dynamic content loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Section -->
+    <section class="additional-services">
+        <div class="additional-bg-image"></div>
+        <div class="additional-overlay"></div>
+        <div class="container">
+            <div class="additional-wrapper animate-on-scroll">
+                <h2 class="section-title">Additional Services</h2>
+                <p class="additional-intro">From design-bid-build to construction management at risk, our expertise includes design-build, integrated project delivery, and more, ensuring tailored approaches for your unique project needs.</p>
+                <div class="services-list-grid">
+                    <div class="service-list-item">
+                        <i class="fas fa-drafting-compass"></i>
+                        <span>Design – Bid – Build</span>
+                    </div>
+                    <div class="service-list-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Lump Sum</span>
+                    </div>
+                    <div class="service-list-item">
+                        <i class="fas fa-gavel"></i>
+                        <span>Hard Bid or Negotiated</span>
+                    </div>
+                    <div class="service-list-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Construction Management at Risk</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proven Process Section -->
+    <section class="proven-process">
+        <div class="process-bg-image"></div>
+        <div class="process-overlay"></div>
+        <div class="container">
+            <div class="process-wrapper animate-on-scroll">
+                <h2 class="section-title text-center">A Proven Process for Success</h2>
+                <p class="process-text">At Man Construction, Inc., our commitment to quality extends to a proven process designed to meet the diverse needs of our clients across various commercial sectors. With competitive pricing and a strong work ethic, we've established enduring relationships with businesses, making us their preferred construction experts. Based in Cypress, TX, our services span the entire state, ensuring that the same level of excellence and dedication no matter the project location.</p>
+                <div class="process-weather">
+                    <i class="fas fa-sun"></i>
+                    <span>34°C</span>
+                    <span>Partly sunny</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dependable Warranty Section -->
+    <section class="dependable-warranty">
+        <div class="warranty-bg-image"></div>
+        <div class="warranty-overlay"></div>
+        <div class="container">
+            <div class="warranty-wrapper animate-on-scroll">
+                <h2 class="section-title">Dependable Warranty</h2>
+                <p class="warranty-text">Our commitment to your satisfaction goes beyond project completion. Man Construction, Inc. stands behind the quality of our work with a standard (1) year material and quality warranty on every project. For added peace of mind, we offer extended warranties on labor and materials upon request, filling any gaps beyond the manufacturer's coverage. Your investment is safeguarded, and our dedication to excellence ensures your continued confidence in the durability and performance of our construction solutions.</p>
+                <a href="#" id="warrantyRequestBtn" class="request-btn">Request More Information →</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Man Construction, Inc.</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Address: 410 W Grand Pkwy S Suite 395, Katy, TX 77494</p>
+                <p><i class="fas fa-envelope"></i> Email Us: info@manconstruction.com | mail@manconstruction.com</p>
+                <p><i class="fas fa-phone"></i> Call Us: +97450173022 | +919791921789</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">HOME</a>
+                <a href="services.html">SERVICES</a>
+                <a href="projects.html">PROJECTS</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026, Man Construction, Inc. All Rights Reserved. Powered by Mano</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/services.js"></script>
+</body>
+</html>
